@@ -1,0 +1,130 @@
+body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: linear-gradient(rgb(248, 230, 230), rgb(250, 234, 191), rgb(250, 231, 244));
+      font-family: "Quicksand", sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 15px 15px;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: rgb(255, 255, 255);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+      overflow: hidden;
+      border: 4px double #ff7d32;
+    }
+
+    .header {
+     
+      padding: 28px 24px 20px;
+      text-align: center;
+      
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 1.05rem;
+      color: #000000;
+      font-weight: 600;
+    }
+
+    .content {
+      padding: 24px;
+    }
+
+    .intro {
+      font-size: 1.05rem;
+      margin: 0 0 24px 0;
+      color: #444;
+    }
+
+    .box {
+      border: 2px dotted #ff7d32;
+      border-radius: 10px;
+      padding: 20px;
+      background-color: rgb(255, 252, 249);
+      
+    }
+
+    .box-title {
+      font-size: 1.18rem;
+      font-weight: 600;
+      margin: 0 0 16px 0;
+      color: #000000;
+    }
+
+    ul.check-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px 0;
+    }
+
+    ul.check-list li {
+      padding-left: 32px;
+      position: relative;
+      margin-bottom: 12px;
+      font-size: 1.03rem;
+    }
+
+    ul.check-list li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #070707;
+      font-weight: bold;
+    }
+
+    .send-to {
+      margin-top: 28px;
+    }
+
+    .send-to dt {
+      font-weight: 600;
+      color: #696e72;
+      margin: 14px 0 4px;
+      font-size: 1.02rem;
+    }
+
+    .send-to dd {
+      margin: 0 0 8px 0;
+      font-size: 1.05rem;
+
+    }
+
+    .proof {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px dashed #ccc;
+      font-size: 1.05rem;
+      text-align: center;
+    }
+
+    .proof a {
+      color: #dd864c;
+      text-decoration: none;
+    }
+    .proof a:hover
+    {
+      color:#ff075a ;
+    }
+
+    .footer-note {
+      margin-top: 28px;
+      font-size: 0.98rem;
+      color: #2c2c2c;
+      text-align: center;
+      font-style: italic;
+    }
+
+    .envelope {
+      font-size: 1.4rem;
+      margin-right: 6px;
+    }
+
+.send-to span
+{
+    color: #000000;
+}
